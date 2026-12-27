@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Workforce</h2>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/employees">Employees</a>
+            <a href="/departments">Departments</a>
+        </div>
+    </nav>
+
+    <h1>Employee Management</h1>
+    <p>Manage your company employees here.</p>
+
+  <form class="employee-form" method="POST" action="/employees">
+    <label>Full Name:</label>
+    <input type="text" name="name" required>
+    
+    <label>Email:</label>
+    <input type="email" name="email" required>
+    
+    <label>Age:</label>
+    <input type="number" name="age" required>
+
+    <button type="submit">Add Employee</button>
+
+  </form>
+
+</body>
+</html>
